@@ -3,7 +3,7 @@ body{margin:0;background:#f1e4c6;color:#2b1b12;font-family:Jost,system-ui,sans-s
 a{color:inherit}a:hover{color:#c6a25e}
 button{font-family:inherit;cursor:pointer}
 a:focus-visible,button:focus-visible{outline:2px solid #c6a25e;outline-offset:3px}
-.peacock{background:#0f3b40 url(images/peacock.jpg) center/cover}
+.peacock{background:#0f3b40 url(peacock.jpg) center/cover}
 .veil{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 35%,rgba(15,59,64,.25),rgba(8,32,35,.88));pointer-events:none}
 .glow{position:absolute;border-radius:50%;filter:blur(70px);pointer-events:none;animation:drift 16s ease-in-out infinite alternate}
 .float{animation:float 7s ease-in-out infinite}
